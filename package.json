@@ -1,0 +1,35 @@
+{
+  "name": "dsh-rich-reply",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Plain-language, concise, rich-form reply policy and selective visual/interaction gate for DSH + GenUI.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "prompt.js",
+    "gate.js",
+    "client.js",
+    "vendor/schemastery.js",
+    "vendor/cosmokit.js",
+    "vendor/schemastery.LICENSE",
+    "vendor/cosmokit.LICENSE",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  }
+}
